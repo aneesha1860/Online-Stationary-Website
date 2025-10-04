@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Online Stationary Website</title><link rel="stylesheet" href="stationary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+</head>
+<body class="classbody">
+    <header class="nav-bar">
+        <div class="logo">
+            <a href="homepage.html"><img src="Stationary_Images/logo.png" alt="Logo" /></a>
+        </div>
+
+        <div class="nav-center">
+            <h1 class="site-title">TINYMINISO</h1>
+        </div>
+
+        <div class="icons">
+            <a href="shopping_cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <div class="payment-container">
+            <div class="left-section">
+                <div class="box">
+                    <h3>Delivering To Reena <span class="change-link">Change</span></h3>
+                    <p>Address ,City, State,Pincode</p>
+                    <span class="delivery-instruction">Add Delivery Instruction</span>
+                </div>
+
+                <div class="box payment-methods">
+                    <h3>Payment Methods</h3>
+
+                    <div class="payment-option">
+                        <input type="radio" id="pay1" name="payment">
+                        <label for="pay1">
+                            Credit Card Or Debit Card
+                            <div class="payment-icons">
+                                <img src="Stationary_Images/Upi.png" alt="upi">
+                                <img src="Stationary_Images/visa.png" alt="visa">
+                                <img src="Stationary_Images/mastercard.png" alt="mastercard">
+                            </div>
+                        </label>
+                    </div>
+                    <br><br><br><br><br><br>
+
+                    <div class="payment-option">
+                        <input type="radio" id="pay2" name="payment">
+                        <label for="pay2">Net Banking</label>
+
+                        <div class="bank-options">
+                            <label>
+                                <input type="radio" name="bank"> HDFC Bank
+                                <img src="Stationary_Images/hdfc.png" alt="HDFC">
+                            </label>
+                            <label>
+                                <input type="radio" name="bank"> AXIS Bank
+                                <img src="Stationary_Images/axis.png" alt="AXIS">
+                            </label>
+                            <label>
+                                <input type="radio" name="bank"> IOB Bank
+                                <img src="Stationary_Images/iob.png" alt="IOB">
+                            </label>
+                            <label>
+                                <input type="radio" name="bank"> Federal Bank
+                                <img src="Stationary_Images/federal.png" alt="Federal">
+                            </label>
+                            <label>
+                                <input type="radio" name="bank"> ICICI Bank
+                                <img src="Stationary_Images/icici.png" alt="ICICI">
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="payment-option">
+                        <input type="radio" id="pay3" name="payment">
+                        <label for="pay3">Cash On Delivery</label>
+                    </div>
+
+                    <button class="continue-btn">Continue</button>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="summary-row">
+                    <span>ITEMS TOTAL</span>
+                    <span>₹ 360.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>DELIVERY CHARGES</span>
+                    <span class="green">FREE</span>
+                </div>
+
+                <div class="totalpayment">
+                    <div class="dotted">
+                        <h4>AMOUNT PAYABLE</h4>
+                        <p class="tax-note">INCLUSIVE ALL TAXES</p>
+                    </div>
+
+                    <div class="amount">
+                        ₹ 360.00
+                    </div>
+                </div>
+                <a href="order_placed.html" class="place-order">PLACE ORDER</a>
+            </div>
+        </div>
+
+    </main>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Online Stationary Website</title>
+    <link rel="stylesheet" href="stationary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+</head>
+<body class="classbody">
+    <header class="nav-bar">
+        <div class="logo">
+            <a href="homepage.html"><img src="Stationary_Images/logo.png" alt="Logo" /></a>
+        </div>
+
+        <div class="nav-center">
+            <h1 class="site-title">TINYMINISO</h1>
+        </div>
+
+        <div class="icons">
+            <a href="shopping_cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </header>
+
+    <main>
+         <div class="checkout-container">
+            <div class="form-section">
+                <h3>Account<span class="arrow-symbol">v</span></h3>
+                <p class="email">namemail@gmail.com</p>
+                <div class="checkbox">
+                    <input type="checkbox" id="whatsapp" checked>
+                    <label for="whatsapp">Get Order Updates On Whatsapp</label>
+                </div>
+
+                <h3>Delivery</h3>
+                <select class="selectoption">
+                    <option value="">Country/Region</option>
+                    <option value="uae">United Arab Emirates</option>
+                    <option value="india">India</option>
+                    <option value="usa">United States</option>
+                </select>
+
+                <div class="name-fields">
+                    <input type="text" class="input-box" placeholder="First Name">
+                    <input type="text" class="input-box" placeholder="Last Name">
+                </div>
+
+                <input type="text" class="input-box" placeholder="Address" />
+                <input type="text" class="input-box" placeholder="Apartment, Suite Etc.,">
+                
+                <div class="city-fields">
+                    <input type="text" class="input-box" placeholder="City">
+                    <input type="text" class="input-box" placeholder="State">
+                    <input type="text" class="input-box" placeholder="Pincode">
+                </div>
+
+                <input type="text" class="input-box" placeholder="Phone Number">
+
+                <div class="checkbox">
+                    <input type="checkbox" id="offers" checked>
+                    <label for="offers">Text Me With News And Offers</label>
+                </div>
+
+                <h3>SHIPPING METHOD</h3>
+                <div class="shipping-method">
+                    <div class="shipping-option active">
+                        <span>Standard Shipping With Online Payment</span>
+                        <span>Rs 60</span>
+                    </div>
+                    <div class="shipping-option">
+                        <span>Express Shipping With Online Payment</span>
+                        <span>Rs 100</span>
+                    </div>
+                </div>
+
+                <h3>PAYMENT</h3>
+                <p>All Transaction Are Secured And Encrypted</p>
+
+                <div class="payment-box">
+                    <p style="background-color: #e5e5fa; padding: 10px 20px;">PhonePe Payment Gate Way (UPI, Card, Netbanking)
+                    <span class="payment-icons">
+                        <img src="Stationary_Images/Upi.png"/>
+                        <img src="Stationary_Images/visa.png"/>
+                        <img src="Stationary_Images/mastercard.png"/>
+                    </span></p>
+                    <img class="payment-image" src="Stationary_Images/payment.png">
+                    <p style="margin-top:15px; font-size:14px; text-align: center;">
+                        After clicking “Pay Now”, you will be redirected to PhonePe Payment Gateway (UPI, Cards & NetBanking) to complete your purchase securely.
+                    </p>
+                </div>
+
+                <div class="pay-now">
+                    <a href="payment.html">Pay Now</a>
+                </div> <br><br><hr>
+
+                <div class="policies">
+                    <span>Refund Policy</span>
+                    <span>Shipping Policy</span>
+                    <span>Terms Of Service</span>
+                </div> <br><br><br>
+            </div> 
+
+            <div class="order-summary">
+                <div class="product">
+                    <img src="Stationary_Images/stationary_product1.png" alt="Product">
+                    <div class="product-details">
+                        <h4>Kawaii Pen Set</h4>
+                        <p>Color : Purple</p>
+                    </div>
+                    <span class="price">Rs 349</span>
+                </div>
+
+                <div class="discount">
+                    <input type="text" placeholder="Discount Code">
+                    <button>Apply</button>
+                </div>
+
+                <div class="totals">
+                    <div><span>Subtotal</span><span>Rs 349</span></div>
+                    <div><span>Shipping</span><span>Rs 60</span></div>
+                    <div class="total"><span>Total</span><span>Rs 409</span></div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    
+</body>
+</html>
+

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add to Cart - Online Stationary Website</title>
+    <link rel="stylesheet" href="stationary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="classbody">
+    <header class="nav-bar">
+        <div class="logo">
+            <a href="homepage.html"><img src="Stationary_Images/logo.png" alt="Logo" /></a>
+        </div>
+
+        <div class="nav-center">
+            <h1 class="site-title">TINYMINISO</h1>
+        </div>
+
+        <div class="icons">
+            <a href="signin.html"><i class="fa-regular fa-user"></i></a>
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+        
+            <div id="search" class="modal">
+                <div class="modal-content">
+                    <a href="#" class="close">&times;</a>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </div>
+
+            <a href="shopping_cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <ul>
+            <li>
+                <details class="gifts-details">
+                    <summary>GIFTS <span>▼</span></summary>
+                    <div class="dropdown-content">
+                        <div>
+                            <h3>NEW ARRIVALS</h3>
+                            <p>GIFTS BY PERSON</p>
+                            <p>GIFTS FOR HIM</p>
+                            <p>GIFTS FOR HER</p>
+                            <p>GIFTS FOR KIDS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY PERSON</h3>
+                            <p>GIFTS FOR FRIENDS</p>
+                            <p>GIFTS FOR HUSBAND</p>
+                            <p>GIFTS FOR WIFE</p>
+                            <p>COUPLE GIFTS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY RELATIONSHIP</h3>
+                            <p>GIFTS FOR MOM</p>
+                            <p>GIFTS FOR DAD</p>
+                            <p>GIFTS FOR BROTHER</p>
+                            <p>GIFTS FOR SISTER</p>
+                            <p>GIFTS FOR TEACHER</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY OCCASION</h3>
+                            <p>BIRTHDAY GIFTS</p>
+                            <p>ANNIVERSARY GIFTS</p>
+                            <p>HOUSE WARMING GIFTS</p>
+                            <p>RETURN GIFTS</p>
+                            <p>WOMEN'S DAY GIFTS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY PRICE</h3>
+                            <p>LUXURY GIFTS</p>
+                            <p>GIFTS UNDER 1000</p>
+                            <p>GIFTS UNDER 500</p>
+                            <p>GIFTS UNDER 300</p>
+                        </div>
+                    </div>
+                </details>
+                <div class="overlay"></div>
+            </li>
+            <li>
+                <details class="category-details">
+                    <summary>SHOP BY CATEGORY</summary>
+                    <div class="category">
+                        <p>ALL STATIONARY</p>
+                        <p>PEN & HIGHLIGHTER</p>
+                        <p>DESK LAMPS</p>
+                        <p>SHARPENERS</p>
+                        <p>ERASERS</p>
+                        <p>GIFT HAMPERS</p>
+                    </div>
+                </details>
+            </li>
+            <li>HOME DECOR</li>
+            <li>
+                <details class="category-details">
+                    <summary>STATIONARY LOVE <span>▼</span></summary>
+                    <div class="category">
+                        <p>ACTION FIGURES</p>
+                        <p>ANIME GIFTS</p>
+                        <p>SIPPERS</p>
+                        <p>BOTTLES</p>
+                        <p>LAMPS</p>
+                    </div>
+                </details>
+            </li>
+            <li>SHOW ME ALL</li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="product-container2">
+            <div class="product-section">
+                <div class="gallery">
+                    <input type="radio" name="gallery" id="img1" checked>
+                    <input type="radio" name="gallery" id="img2">
+                    <input type="radio" name="gallery" id="img3">
+                    <input type="radio" name="gallery" id="img4">
+                    <input type="radio" name="gallery" id="img5">
+
+                    <div class="main-image">
+                        <img src="Stationary_Images/stationary_product1.png" alt="Image 1">
+                        <img src="Stationary_Images/thumbnail1.png" alt="Image 2">
+                        <img src="Stationary_Images/thumbnail2.png" alt="Image 3">
+                        <img src="Stationary_Images/thumbnail3.png" alt="Image 4">
+                        <img src="Stationary_Images/thumbnail4.png" alt="Image 5">
+                    </div>
+
+        
+                    <div class="thumbnails">
+                        <label for="img1"><img src="Stationary_Images/stationary_product1.png" alt=""></label>
+                        <label for="img2"><img src="Stationary_Images/thumbnail1.png" alt=""></label>
+                        <label for="img3"><img src="Stationary_Images/thumbnail2.png" alt=""></label>
+                        <label for="img4"><img src="Stationary_Images/thumbnail3.png" alt=""></label>
+                        <label for="img5"><img src="Stationary_Images/thumbnail4.png" alt=""></label>
+                    </div>
+                </div>
+
+                <div class="product-details2">
+                    <h2>Kawaii Gel Pen Set</h2>
+                    <p class="rating"> 4.5 <span style="color: green;">⭐⭐⭐⭐⭐</span></p>
+                    <p class="price">Rs. 349.00 <del>Rs. 499.00</del></p>
+                    <p>SHIPPING CALCULATED AT CHECKOUT</p>
+
+                    <div class="options">
+                        <label>COLOR</label><br>
+                        <select class="select">
+                            <option>PINK</option>
+                            <option>PURPLE</option>
+                            <option>GREEN</option>
+                            <option>BLUE</option>
+                        </select>
+                    </div>
+
+                    <div class="options quantity-box1">
+                        <label>QUANTITY</label><br>
+                        <input type="number" value="1" min="1">
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#cart" class="add-cart">ADD TO CART</a>
+                        <a href="checkout.html" class="buy-now">BUY NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sale-details">
+                <div class="bigsale">
+                    <div class="sale-style">BIG SALE<img src="Stationary_Images/saleimage1.png" alt="saleimage1" width="150px"></div>
+                    <img style="align-self: flex-end;" src="Stationary_Images/saleimage2.png" alt="saleimage2" width="300px">
+                    <img style="align-self: flex-start;" src="Stationary_Images/saleimage3.png" alt="saleimage3" width="200px">
+                </div>
+                <div class="description">
+                    <p>The Kawaii Gel Pen Set is crafted from high-quality, premium materials, ensuring a smooth and enjoyable writing experience. These pens are built to last and designed for everyday use, providing consistent ink flow and reliability.</p>
+
+                    <div class="specs">
+                        <h3>PRODUCT SPECIFICATIONS</h3>
+                        <ul>
+                            <li>Material: ABS</li>
+                            <li>Ink Color: Black</li>
+                            <li>Type: Gel Pen</li>
+                            <li>Colors: Pink, Brown, Purple, Green and Sky Blue</li>
+                            <li>Writing Point: 0.5mm</li>
+                            <li>Set of 5</li>
+                            <li>Sold Individually</li>
+                        </ul>
+                    </div>
+
+                    <p>The Kawaii Gel Pen Set destines to impress, and priced at only Rs. 349.00, for a limited time.</p>
+                    <p>Inventory Last Updated: Jun 14, 2025</p>
+                </div>
+            </div>
+
+
+            <div class="review-section">
+                <h2>CUSTOMER REVIEW</h2>
+
+                <div class="review-summary">
+                    <div class="average-rating">
+                        <div class="stars">★★★★★</div>
+                        <p>5 OUT OF 5</p>
+                        <p>BASED ON 1 REVIEW</p>
+                    </div>
+
+                    <div class="rating-bars">
+                        <div class="bar"><span>★★★★★</span> 
+                            <div class="progress"><div style="width: 100%"></div></div> 1
+                        </div>
+                        <div class="bar"><span>★★★★☆</span> 
+                            <div class="progress"><div style="width: 0%"></div></div> 0
+                        </div>
+                        <div class="bar"><span>★★★☆☆</span> 
+                            <div class="progress"><div style="width: 0%"></div></div> 0
+                        </div>
+                        <div class="bar"><span>★★☆☆☆</span> 
+                            <div class="progress"><div style="width: 0%"></div></div> 0
+                        </div>
+                        <div class="bar"><span>★☆☆☆☆</span> 
+                            <div class="progress"><div style="width: 0%"></div></div> 0
+                        </div>
+                    </div>
+
+                    <div class="write-review">
+                        <p>WRITE REVIEW</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent">
+                MOST RECENT
+            </div>
+
+            
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <div class="review-header">
+                    <div class="left">
+                        <span class="user-icon">👤</span>
+                        <span class="username">SOUMI</span>
+                        <span class="verified">VERIFIED</span>
+                    </div>
+                    <div class="date">04/19/2025</div>
+                </div>
+
+                <div class="review-text">
+                    <p>Good quality ink and smooth grip!</p>
+                    <p>It looks aesthetic and I was able to write very smoothly with it. 
+                    Would definitely recommend others to buy the set.</p>
+                </div>
+            </div>
+
+
+            <h2 class="product-title" style="color: black;">YOU MAY ALSO LIKE</h2>
+
+            <div class="product-container">
+                <div class="stationary-productcard">
+                    <img src="Stationary_Images/stationary_product2.png" alt="Product 2">
+                    <span class="badge">SALE</span>
+                    <h2>MULTI COMPARTMENT KAWAII PENCIL POUCH</h2>
+                    <p class="price">SALE PRICE RS. 499.00</p>
+                    <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+                </div>
+
+                <div class="stationary-productcard">
+                    <img src="Stationary_Images/stationary_product3.png" alt="Product 3">
+                    <span class="badge">SALE</span>
+                    <h2>SANRIO TAPE DISPENSER</h2>
+                    <p class="price">SALE PRICE RS. 499.00</p>
+                    <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+                </div>
+
+                <div class="stationary-productcard">
+                    <img src="Stationary_Images/stationary_product4.png" alt="Product 4">
+                    <span class="badge">SALE</span>
+                    <h2>MINI KEYCHAIN POCKET DIARY</h2>
+                    <p class="price">SALE PRICE RS. 175.00</p>
+                    <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 249.00</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="cart" class="overlay1">
+            <div class="cart-modal">
+                <div class="cart-header1">
+                    <h3>JUST ADDED TO CART</h3>
+                    <a href="#" class="close-btn">&times;</a>
+                </div>
+
+                <div class="cart-body">
+                    <img src="Stationary_Images/stationary_product1.png" alt="Product" class="cart-img">
+                    <div class="cart-details">
+                        <h4>KWALI GEN PEN SET</h4>
+                        <p>COLOR : PURPLE</p>
+                        <p>QTY : 1</p>
+                    </div>
+                </div>
+
+                <div class="cart-footer1">
+                    <a href="#" class="view-cart">VIEW CART (1)</a>
+                    <a href="#" class="continue">CONTINUE SHOPPING</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li>SEARCH</li>
+                    <li>CONTACT US</li>
+                    <li>TINYMINYMO - VISIT OUR STORE</li>
+                    <li>ABOUT US</li>
+                    <li>SHIPPING POLICY</li>
+                    <li>RETURNS & REFUND</li>
+                    <li>PRIVACY POLICY</li>
+                    <li>TERMS OF SERVICE</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>REACH OUT TO US</h4>
+                <p>+91-7834891711</p>
+                <p>SUPPORT@TINYMINYMO.COM</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>CATEGORIES</h4>
+                <ul>
+                    <li>GIFTS</li>
+                    <li>SHOP BY CATEGORY</li>
+                    <li>HOME DECOR</li>
+                    <li>HOME & PERSONAL</li>
+                    <li>STATIONARY LOVE</li>
+                    <li>BAR & KITCHEN</li>
+                    <li>OUT OF THE BOX</li>
+                    <li>TECH ESSENTIALS</li>
+                    <li>SHOW ME ALL</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>SHOP BY CATEGORY</h4>
+                <ul>
+                    <li>UNICORN LOVE</li>
+                    <li>COUPLE GIFTS</li>
+                    <li>GIFTS FOR HIM</li>
+                    <li>GIFTS FOR HER</li>
+                    <li>TOP SELLING PRODUCTS</li>
+                    <li>SUPERHERO FANS</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+
+</body>
+</html>

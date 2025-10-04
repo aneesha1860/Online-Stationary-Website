@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Stationary Website</title>
+    <link rel="stylesheet" href="stationary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="classbody">
+    <header class="nav-bar">
+        <div class="logo">
+            <img src="Stationary_Images/logo.png" alt="Logo" />
+        </div>
+
+        <div class="nav-center">
+            <h1 class="site-title">TINYMINISO</h1>
+        </div>
+
+        <div class="icons">
+            <a href="signin.html"><i class="fa-regular fa-user"></i></a>
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+        
+            <div id="search" class="modal">
+                <div style="background-color: #fff5f7;" class="modal-content">
+                    <a href="#" class="close">&times;</a>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </div>
+
+            <a href="shopping_cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <ul>
+            <li>
+                <details class="gifts-details">
+                    <summary>GIFTS <span>▼</span></summary>
+                    <div class="dropdown-content">
+                        <div>
+                            <h3>NEW ARRIVALS</h3>
+                            <p>GIFTS BY PERSON</p>
+                            <p>GIFTS FOR HIM</p>
+                            <p>GIFTS FOR HER</p>
+                            <p>GIFTS FOR KIDS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY PERSON</h3>
+                            <p>GIFTS FOR FRIENDS</p>
+                            <p>GIFTS FOR HUSBAND</p>
+                            <p>GIFTS FOR WIFE</p>
+                            <p>COUPLE GIFTS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY RELATIONSHIP</h3>
+                            <p>GIFTS FOR MOM</p>
+                            <p>GIFTS FOR DAD</p>
+                            <p>GIFTS FOR BROTHER</p>
+                            <p>GIFTS FOR SISTER</p>
+                            <p>GIFTS FOR TEACHER</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY OCCASION</h3>
+                            <p>BIRTHDAY GIFTS</p>
+                            <p>ANNIVERSARY GIFTS</p>
+                            <p>HOUSE WARMING GIFTS</p>
+                            <p>RETURN GIFTS</p>
+                            <p>WOMEN'S DAY GIFTS</p>
+                        </div>
+                        <div>
+                            <h3>GIFTS BY PRICE</h3>
+                            <p>LUXURY GIFTS</p>
+                            <p>GIFTS UNDER 1000</p>
+                            <p>GIFTS UNDER 500</p>
+                            <p>GIFTS UNDER 300</p>
+                        </div>
+                    </div>
+                </details>
+                <div class="overlay"></div>
+            </li>
+            <li>
+                <details class="category-details">
+                    <summary>SHOP BY CATEGORY</summary>
+                    <div class="category">
+                        <p>ALL STATIONARY</p>
+                        <p>PEN & HIGHLIGHTER</p>
+                        <p>DESK LAMPS</p>
+                        <p>SHARPENERS</p>
+                        <p>ERASERS</p>
+                        <p>GIFT HAMPERS</p>
+                    </div>
+                </details>
+            </li>
+            <li>HOME DECOR</li>
+            <li>
+                <details class="category-details">
+                    <summary>STATIONARY LOVE <span>▼</span></summary>
+                    <div class="category">
+                        <p>ACTION FIGURES</p>
+                        <p>ANIME GIFTS</p>
+                        <p>SIPPERS</p>
+                        <p>BOTTLES</p>
+                        <p>LAMPS</p>
+                    </div>
+                </details>
+            </li>
+            <li>SHOW ME ALL</li>
+        </ul>
+    </nav>
+
+    <main>
+        <div  id="myCarousel" class="carousel slide carousel-fade mt-5" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval = "1000">
+                    <img src="Stationary_Images/slide_1.png" class="d-block w-100" alt="Banner 1">
+                </div>
+                
+                <div class="carousel-item" data-bs-interval="1000">
+                    <img src="Stationary_Images/slide_2.png" class="d-block w-100" alt="Banner 2">
+                </div>
+                
+                <div class="carousel-item" data-bs-interval="1000">
+                    <img src="Stationary_Images/slide_3.png" class="d-block w-100" alt="Banner 3">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="1000">
+                    <img src="Stationary_Images/slide_4.png" class="d-block w-100" alt="Banner 3">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="1000">
+                    <img src="Stationary_Images/slide_5.png" class="d-block w-100" alt="Banner 3">
+                </div>
+            </div>
+        </div> 
+
+        <h2 class="product-title">NEW ARRIVALS</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <a href="newarrival.html"><img src="Stationary_Images/product1.png" alt="Product 1"></a>
+                <h2>PLUSH NAUGHTY SHIN-CHAN 3D</h2>
+                <p class="price">SALE PRICE RS. 499.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="Stationary_Images/product2.png" alt="Product 2">
+                <h2>SANRIO MIRROR WITH COMB</h2>
+                <p class="price">SALE PRICE RS. 499.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="Stationary_Images/product3.png" alt="Product 3">
+                <h2>DINO STAPLER</h2>
+                <p class="price">SALE PRICE RS. 399.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 499.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="Stationary_Images/product4.png" alt="Product 4">
+                <h2>PINWHEEL PAPER CUTTER</h2>
+                <p class="price">SALE PRICE RS. 110.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 180.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="Stationary_Images/product5.png" alt="Product 5">
+                <h2>MEGAMOUTH JUMBO ERASER</h2>
+                <p class="price">SALE PRICE RS. 150.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 199.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="Stationary_Images/product1.png" alt="Product 6">
+                <h2>MINI TEDDY ERASER</h2>
+                <p class="price">SALE PRICE RS. 45.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 80.00</p>
+            </div>
+        </div>
+
+        <h2 class="product-title">STATIONARY LOVE</h2>
+        <div class="product-container">
+            <div class="stationary-productcard">
+                <a href="newarrival.html"><img src="Stationary_Images/stationary_product1.png" alt="Product 1"></a>
+                <span class="badge">SALE</span>
+                <h2>KAWAII GEL PEN SET</h2>
+                <p class="price">SALE PRICE RS. 399.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 499.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/stationary_product2.png" alt="Product 2">
+                <span class="badge">SALE</span>
+                <h2>MULTI COMPARTMENT KAWAII PENCIL POUCH</h2>
+                <p class="price">SALE PRICE RS. 499.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/stationary_product3.png" alt="Product 3">
+                <span class="badge">SALE</span>
+                <h2>SANRIO TAPE DISPENSER</h2>
+                <p class="price">SALE PRICE RS. 499.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 599.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/stationary_product4.png" alt="Product 4">
+                <span class="badge">SALE</span>
+                <h2>MINI KEYCHAIN POCKET DIARY</h2>
+                <p class="price">SALE PRICE RS. 175.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 249.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/stationary_product5.png" alt="Product 5">
+                <span class="badge">SALE</span>
+                <h2>ACRYLIC PEN SET</h2>
+                <p class="price">SALE PRICE RS. 499.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 699.00</p>
+            </div>
+        </div>
+
+        <h2 class="product-title">QUIRKY BOTTLES</h2>
+        <div class="product-container">
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/bottleimage1.png" alt="Product 1">
+                <h2>CINNAMOROLL HOT AND COLD WATER BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 1,675.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 1,999.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/bottleimage2.png" alt="Product 2">
+                <h2>TOAST WATER BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 1,675.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 1,999.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/bottleimage3.png" alt="Product 3">
+                <h2>SANRIO INSULATED DUAL BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 699.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 799.00</p>
+            </div>
+
+            <div class="stationary-productcard">
+                <img src="Stationary_Images/bottleimage4.png" alt="Product 4">
+                <h2>KAWAII ANIMAL TEMPERATURE DISPLAY SIPPER BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 699.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 799.00</p>
+            </div>
+        </div>
+
+        <img src="Stationary_Images/banner.png" alt="Bobble head banner" class="img-fluid p-2">
+
+        <h2 class="product-title">MOST POPULAR</h2>
+        <div class="product-container">
+            <div class="popular-productcard">
+                <img src="Stationary_Images/popularimage1.png" alt="Product 1">
+                <h2>SANRIO HOT AND COLD WATER BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 1,699.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 1,799.00</p>
+            </div>
+
+            <div class="popular-productcard">
+                <img src="Stationary_Images/popularimage2.png" alt="Product 2">
+                <h2>KAWAII TOAST NIGHT LIGHT</h2>
+                <p class="price">SALE PRICE RS. 1,699.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 1,799.00</p>
+            </div>
+
+            <div class="popular-productcard">
+                <img src="Stationary_Images/popularimage3.png" alt="Product 3">
+                <h2>CUTE SNOOPY SIPPER</h2>
+                <p class="price">SALE PRICE RS. 2,299.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 2,799.00</p>
+            </div>
+
+            <div class="popular-productcard">
+                <img src="Stationary_Images/popularimage4.png" alt="Product 4">
+                <h2>VACUUM INSULATED TRAVEL BOTTLE</h2>
+                <p class="price">SALE PRICE RS. 949.00</p>
+                <p class="price" style="text-decoration: line-through;">REGULAR PRICE RS. 1,000.00</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li>SEARCH</li>
+                    <li>CONTACT US</li>
+                    <li>TINYMINYMO - VISIT OUR STORE</li>
+                    <li>ABOUT US</li>
+                    <li>SHIPPING POLICY</li>
+                    <li>RETURNS & REFUND</li>
+                    <li>PRIVACY POLICY</li>
+                    <li>TERMS OF SERVICE</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>REACH OUT TO US</h4>
+                <p>+91-7834891711</p>
+                <p>SUPPORT@TINYMINYMO.COM</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>CATEGORIES</h4>
+                <ul>
+                    <li>GIFTS</li>
+                    <li>SHOP BY CATEGORY</li>
+                    <li>HOME DECOR</li>
+                    <li>HOME & PERSONAL</li>
+                    <li>STATIONARY LOVE</li>
+                    <li>BAR & KITCHEN</li>
+                    <li>OUT OF THE BOX</li>
+                    <li>TECH ESSENTIALS</li>
+                    <li>SHOW ME ALL</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>SHOP BY CATEGORY</h4>
+                <ul>
+                    <li>UNICORN LOVE</li>
+                    <li>COUPLE GIFTS</li>
+                    <li>GIFTS FOR HIM</li>
+                    <li>GIFTS FOR HER</li>
+                    <li>TOP SELLING PRODUCTS</li>
+                    <li>SUPERHERO FANS</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
+
+ 

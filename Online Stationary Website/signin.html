@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stationary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Sign Up page</title>
+</head>
+<body class="classbody">
+    <header class="nav-bar">
+        <div class="logo">
+            <a href="homepage.html"><img src="Stationary_Images/logo.png" alt="Logo" /></a>
+        </div>
+
+        <div class="nav-center">
+            <h1 class="site-title">TINYMINISO</h1>
+        </div>
+
+        <div class="icons">
+            <a href="signin.html"><i class="fa-regular fa-user"></i></a>
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+        
+            <div id="search" class="modal">
+                <div class="modal-content">
+                    <a href="#" class="close">&times;</a>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </div>
+
+            <a href="shopping_cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </header>
+
+    <div class="signupcontainer">
+        <div class="container-form">
+            <h2 class="signin">SIGN IN</h2>
+            <div class="signup-link">
+                Don't Have An Account ? <a href="signup.html">Sign Up</a>
+            </div>
+
+            <p class="info-text">OTP Will Be Send To Your Registered Email ID</p>
+
+            <input class="input-box" type="email" id="email" placeholder="Enter Email Id or Mobile No">
+
+            <button class="btn" type="submit" onclick="window.location.href='homepage.html'">SEND OTP</button>
+
+            
+            <div class="divider">
+                <span>Or Sign In</span>
+            </div>
+
+            <button type="submit" class="passwordsignin">SIGN IN WITH PASSWORD</button>
+        </div>
+    </div>
+</body>
+</html>
